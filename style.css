@@ -1,0 +1,266 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+
+#logo1{
+padding:1%;
+margin-bottom: 10px;
+
+  background-color: lightgray;
+}
+
+#nav-1{
+ margin-bottom: 10px;
+  background-color:lightgray;
+min-height: 100px;
+line-height: 100px;
+text-align: center;
+
+}
+
+#banner{
+  
+  margin-bottom: 10px;
+  height: 200px;
+  background-image: url(./images.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#mainContent{
+  width: 100%;
+  margin-bottom:10px;
+  align-items: center;
+
+}
+
+.sidebar{
+  background-color:lightgray;
+  width: 20%;
+  float: left;
+  min-height: 300px;
+  line-height: 300px;
+  text-align: center;
+}
+
+.bodyArea{
+  width: 75%;
+  background-color: lightgray;
+  float: right;
+  min-height: 300px;
+  line-height: 300px;
+   text-align: center;
+}
+
+.clearfix::after{
+  content: " ";
+  clear: both;
+  display: block;
+}
+
+#footer{
+  background-color: lightgray;
+  text-align: center;
+}
+
+#content-wrap{
+
+  width: 80%;
+  margin: auto;
+  margin-bottom: 50px;
+}
+
+#logo-nav{
+  width: 100%;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+#header-div{
+
+  width: 100%;
+}
+
+#intro-div{
+  width: 100%;
+  background-color:lightgray;
+  margin-bottom: 10px;
+  min-height: 200px;
+  line-height: 200px;
+  text-align: center;
+
+}
+
+#box-wrap{
+  
+  margin-top: 10px;
+}
+
+
+.logo2{
+  width: 20%;
+  min-height: 200px;
+  line-height: 200px;
+  float: left;
+  background-color: lightgray;
+  padding-left: 1%;
+}
+
+.nav-2{
+    width: 70%;
+  min-height: 200px;
+  line-height: 200px;
+  float: right;
+  min-height: 100%;
+  background-color: lightgray;
+  text-align: center;
+}
+
+
+
+
+.box{
+  background-color: lightgray;
+  min-height: 300px;
+  line-height: 300px;
+  width: 30%;
+  float: left;
+  text-align:center ;
+}
+
+#box-wrap{
+  margin-bottom: 10px;
+}
+
+.box:nth-child(2){
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+#logo3{
+  padding:1%;
+margin-bottom: 10px;
+background-color: lightgray;
+
+}
+
+#side-head-wrap{
+  margin-bottom: 10px;
+
+}
+
+.side-bar-nav-3{
+  min-height: 500px;
+  width: 10%;
+  float: left;
+  background-color: lightgray;
+  padding-left: 1%;
+  padding-top: 1%;
+
+}
+#banner-bodyArea{
+   min-height: 500px;
+  width: 85%;
+  float: right;
+  background-color: light;
+}
+
+#banner-2{
+  
+  margin-bottom: 10px;
+  height: 200px;
+  background-image: url(./images.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#body-area{
+  background-color:lightgray;
+  min-height: 255px;
+  line-height: 255px;
+  text-align: center;
+}
+
+#logo-nav-div{
+  background-color:lightgray;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#small-boxes-wrap{
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+#big-boxes-wrap{
+   width: 100%;
+  margin-bottom: 10px;
+}
+
+.logo-4{
+ min-height: 50px;
+ line-height: 50px;
+ margin-left: 1%;;
+ width: 20%;
+ float: left;
+}
+
+.nav-4{
+ min-height: 50px;
+ line-height: 50px;
+ width: 75%;
+ float: right;
+ text-align: center;
+}
+
+
+#small-boxes-wrap{
+  margin-bottom: 10px;
+}
+.small-boxes{ 
+  margin-bottom: 10px;
+  width: 16%;
+  min-height: 300px;
+  float: left;
+}
+.small-boxes:nth-child(2){
+  margin-left: 12%;
+  margin-right: 12%;
+}
+.small-boxes:nth-child(3){
+  margin-right: 12%;
+}
+
+.boxes{
+  background-color: lightgray;
+  margin-bottom: 10px;
+  min-height: 75px;
+  line-height: 75px;
+  text-align: center;
+}
+
+#big-boxes-wrap{
+  margin-bottom: 10px;
+}
+
+.big-box{
+
+    background-color:lightgray;
+    min-height: 100px;
+    line-height: 100px;
+    width: 30%;
+    float: left;
+    text-align: center;
+}
+
+.big-box:nth-child(2){
+
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
